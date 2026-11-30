@@ -8,4 +8,5 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 
 Route::apiResource('posts', PostController::class);
+Route::apiResource('tags', TagController::class);
 

@@ -1,32 +1,34 @@
 import { useState, useEffect } from "react";
 import { Link } from '@inertiajs/react'
 import axios from "axios";
-import story_list from '../../data/story_list.json';
 import StoryTag from './Tag';
 import { config } from "@/config";
 
 interface Story {
     id: number; // Unique identifier
     name: string; // Display text
-    tags: { id: number; name: string; description: string }[]; // Tags for the story
+    tags: { 
+        id: number; 
+        name: string; 
+        description: string 
+    }[]; // Tags for the story
     description: string; // Story description
     content: string;  // Story
 }
 
 function StoryList() {
-//    const stories: Story[] = story_list.data;
-  const [stories, setStories] = useState([]);
-  const [loading, setLoading] = useState(false);
+    const [stories, setStories] = useState([]);
+    const [loading, setLoading] = useState(false);
 
-  useEffect(() => {
-    const loadStories = async () => {
-      setLoading(true);
-      const res = await axios.get(`${config.apiBaseUrl}/api/stories`);
-      setStories(res.data);
-      setLoading(false);
-    };
-    loadStories();
-  }, []);
+    useEffect(() => {
+        const loadStories = async () => {
+            setLoading(true);
+            const res = await axios.get(`${config.apiBaseUrl}/api/stories`);
+            setStories(res.data);
+            setLoading(false);
+        };
+        loadStories();
+    }, []);
 
     return (
         <>
@@ -42,8 +44,7 @@ function StoryList() {
                     ))}
                 </article>
                 ))}
-            </div>
-                                    
+            </div>                
         </>
     )
 }

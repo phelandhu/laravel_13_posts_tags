@@ -18,8 +18,8 @@ Route::get('/users', function () {
     return response()->json($users);
 });
 
-Route::get('/tags', [TagController::class, 'front_tags']);
-Route::get('/tags/{id}', [TagController::class, 'front_tags']);  //change it so it gets all of the stories with this tag
+//Route::get('/tags', [TagController::class, 'front_tags']);
+//Route::get('/tags/{id}', [TagController::class, 'front_tags']);  //change it so it gets all of the stories with this tag
 
     
 //Route::get('/stories', [PostController::class, 'front_stories']);

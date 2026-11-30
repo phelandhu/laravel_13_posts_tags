@@ -14,7 +14,10 @@ class TagController extends Controller
      */
     public function index()
     {
-        //
+//        $tags = Tag::all();
+        $tag = new Tag();
+        $tags = $tag->getTagFrontPage();
+        return response()->json($tags);
     }
 
     /**
