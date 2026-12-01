@@ -23,7 +23,7 @@ function StoryList() {
     useEffect(() => {
         const loadStories = async () => {
             setLoading(true);
-            const res = await axios.get(`${config.apiBaseUrl}/api/stories`);
+            const res = await axios.get(`${config.apiBaseUrl}/api/v1/stories`);
             setStories(res.data);
             setLoading(false);
         };
@@ -34,7 +34,7 @@ function StoryList() {
         <>
             <div className="cards">
                 {
-                loading ? <p>Loading...</p> : Array.isArray(stories.data) && stories.data.map((story) => (
+                loading ? <p>Loading...</p> : Array.isArray(stories) && stories.map((story) => (
                 <article className="card" key={story.id}>
                     <div>
                         <span><Link href={`/story/${story.id}`}>{story.title}</Link></span> - {story.description}

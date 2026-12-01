@@ -126,7 +126,11 @@ https://www.amazon.com/dp/B0C69FFVHH
 ESP32-S3 1.47inch Display Development Board, 172×320 Pixels, 262K Color, Dual-Core Processor Up to 240MHz Frequency, Supports Wi-F-i & Blue-Too-th with Colorful RGB LED, ESP32 with Display
 https://www.amazon.com/dp/B0DJW4N962
 
+DC 5V/12V Bluetooth 5.0 Audio Decoder Board Audio Module USB AUX SD FM Radio Lossless MP3/ WMA/WAV/FLAC/APE Decoder Board Module, Colors Screen Display (Black)
+https://www.amazon.com/dp/B07LG566DS
 
+waveshare 4inch Square Capacitive Touch Screen LCD Compatible with Raspberry Pi 4B/3B+/3B/2B/B+/A+/Zero/Zero W/WH/Zero 2W 720×720 Resolution DPI IPS Toughened Glass Cover Low Power Solution
+https://www.amazon.com/dp/B093D9LQ2T
 
 
 

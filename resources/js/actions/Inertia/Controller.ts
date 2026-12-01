@@ -1,4 +1,4 @@
-import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition } from './../../wayfinder'
+import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition, applyUrlDefaults } from './../../wayfinder'
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
@@ -79,6 +79,202 @@ Controller980bb49ee7ae63891f1d891d2fbcf1c9Form.head = (options?: RouteQueryOptio
 })
 
 Controller980bb49ee7ae63891f1d891d2fbcf1c9.form = Controller980bb49ee7ae63891f1d891d2fbcf1c9Form
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tags/{ID}'
+*/
+const Controller482b287d26c99650417459c2e1e064de = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+    method: 'get',
+})
+
+Controller482b287d26c99650417459c2e1e064de.definition = {
+    methods: ["get","head"],
+    url: '/tags/{ID}',
+} satisfies RouteDefinition<["get","head"]>
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tags/{ID}'
+*/
+Controller482b287d26c99650417459c2e1e064de.url = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions) => {
+    if (typeof args === 'string' || typeof args === 'number') {
+        args = { ID: args }
+    }
+
+    if (Array.isArray(args)) {
+        args = {
+            ID: args[0],
+        }
+    }
+
+    args = applyUrlDefaults(args)
+
+    const parsedArgs = {
+        ID: args.ID,
+    }
+
+    return Controller482b287d26c99650417459c2e1e064de.definition.url
+            .replace('{ID}', parsedArgs.ID.toString())
+            .replace(/\/+$/, '') + queryParams(options)
+}
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tags/{ID}'
+*/
+Controller482b287d26c99650417459c2e1e064de.get = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tags/{ID}'
+*/
+Controller482b287d26c99650417459c2e1e064de.head = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+    method: 'head',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tags/{ID}'
+*/
+const Controller482b287d26c99650417459c2e1e064deForm = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tags/{ID}'
+*/
+Controller482b287d26c99650417459c2e1e064deForm.get = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tags/{ID}'
+*/
+Controller482b287d26c99650417459c2e1e064deForm.head = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controller482b287d26c99650417459c2e1e064de.url(args, {
+        [options?.mergeQuery ? 'mergeQuery' : 'query']: {
+            _method: 'HEAD',
+            ...(options?.query ?? options?.mergeQuery ?? {}),
+        }
+    }),
+    method: 'get',
+})
+
+Controller482b287d26c99650417459c2e1e064de.form = Controller482b287d26c99650417459c2e1e064deForm
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/story/{id}'
+*/
+const Controller81a5059f246dd06975fb153d7696c813 = (args: { id: string | number } | [id: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controller81a5059f246dd06975fb153d7696c813.url(args, options),
+    method: 'get',
+})
+
+Controller81a5059f246dd06975fb153d7696c813.definition = {
+    methods: ["get","head"],
+    url: '/story/{id}',
+} satisfies RouteDefinition<["get","head"]>
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/story/{id}'
+*/
+Controller81a5059f246dd06975fb153d7696c813.url = (args: { id: string | number } | [id: string | number ] | string | number, options?: RouteQueryOptions) => {
+    if (typeof args === 'string' || typeof args === 'number') {
+        args = { id: args }
+    }
+
+    if (Array.isArray(args)) {
+        args = {
+            id: args[0],
+        }
+    }
+
+    args = applyUrlDefaults(args)
+
+    const parsedArgs = {
+        id: args.id,
+    }
+
+    return Controller81a5059f246dd06975fb153d7696c813.definition.url
+            .replace('{id}', parsedArgs.id.toString())
+            .replace(/\/+$/, '') + queryParams(options)
+}
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/story/{id}'
+*/
+Controller81a5059f246dd06975fb153d7696c813.get = (args: { id: string | number } | [id: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controller81a5059f246dd06975fb153d7696c813.url(args, options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/story/{id}'
+*/
+Controller81a5059f246dd06975fb153d7696c813.head = (args: { id: string | number } | [id: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: Controller81a5059f246dd06975fb153d7696c813.url(args, options),
+    method: 'head',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/story/{id}'
+*/
+const Controller81a5059f246dd06975fb153d7696c813Form = (args: { id: string | number } | [id: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controller81a5059f246dd06975fb153d7696c813.url(args, options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/story/{id}'
+*/
+Controller81a5059f246dd06975fb153d7696c813Form.get = (args: { id: string | number } | [id: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controller81a5059f246dd06975fb153d7696c813.url(args, options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/story/{id}'
+*/
+Controller81a5059f246dd06975fb153d7696c813Form.head = (args: { id: string | number } | [id: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controller81a5059f246dd06975fb153d7696c813.url(args, {
+        [options?.mergeQuery ? 'mergeQuery' : 'query']: {
+            _method: 'HEAD',
+            ...(options?.query ?? options?.mergeQuery ?? {}),
+        }
+    }),
+    method: 'get',
+})
+
+Controller81a5059f246dd06975fb153d7696c813.form = Controller81a5059f246dd06975fb153d7696c813Form
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
@@ -328,6 +524,8 @@ Controllere19ee86e9cf603ce1a59a1ec5d21dec5.form = Controllere19ee86e9cf603ce1a59
 */
 const Controller = {
     '/': Controller980bb49ee7ae63891f1d891d2fbcf1c9,
+    '/tags/{ID}': Controller482b287d26c99650417459c2e1e064de,
+    '/story/{id}': Controller81a5059f246dd06975fb153d7696c813,
     '/students': Controller256bd316da50b30bb240fb5d05a8acc0,
     '/dashboard': Controller42a740574ecbfbac32f8cc353fc32db9,
     '/settings/appearance': Controllere19ee86e9cf603ce1a59a1ec5d21dec5,

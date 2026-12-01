@@ -16,6 +16,11 @@ Route::get('/tags/{id}', function ($id) {
 */
 Route::inertia('/', 'welcome')->name('home');
 
+Route::inertia('/tags/{ID}', 'welcome');
+
+Route::inertia('/story/{id}', 'welcome');
+
+
 Route::inertia('/students', 'Students/Index', [
     'foo' => 'bar',
     'boo' => 'boo'

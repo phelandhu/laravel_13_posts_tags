@@ -1,11 +1,22 @@
 import story_list from '../../data/story_list.json';
-import { useRef } from 'react';
+import { useRef, useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
+import { config } from "@/config";
 
 function StoryShow() {
-    const initialized = useRef(false)
-
+    const initialized = useRef(false);
+    const [stories, setStories] = useState([]);
+    const [loading, setLoading] = useState(false);
     const { id } = useParams();
+    useEffect(() => {
+        const loadStories = async () => {
+            setLoading(true);
+            const res = await axios.get(`${config.apiBaseUrl}/api/v1/stories`);
+            setStories(res.data);
+            setLoading(false);
+        };
+        loadStories();
+    }, []);
 
     if (!initialized.current) {
         initialized.current = true

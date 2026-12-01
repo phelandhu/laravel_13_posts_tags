@@ -10,9 +10,38 @@ Kiba Is A Dark & Disturbing Deconstruction Of Family-Friendly Battle Anime
 SD Gundam Force Gives The Iconic Mecha Franchise A Silly Makeover
 D.I.C.E. Delivers Kid-Friendly Dino-Based Robot Battles
 
+RPG games that flopped: Pixel Dragon
+Alpha Protocol
+Amalore
+Greed Fall
+Dragons Dogma: Dark Arisen
+Elex
+Outward
+Arcanum of steamworks
+The last Remnant
+Lost Odyssey
+Divinity: Dragon Kingdom
+
+
+
 
 https://stackoverflow.com/questions/40719951/how-to-use-react-router-with-laravel
 
 https://laracasts.com/discuss/channels/javascript/laravel-mix-solution-to-historyapifallback
 
 https://www.reddit.com/r/reactjs/comments/1xlo86x/best_way_to_structure_react_router_in_a_large/
+
+React Tooltips
+https://react-tooltip.com/docs/getting-started
+
+Tailwind CSS Color
+https://tailwindcss.com/docs/color
+Alignment
+https://tailwindcss.com/docs/align-content
+Theme Variables
+https://tailwindcss.com/docs/theme
+Text decoration instructions
+https://runebook.dev/en/docs/tailwindcss/text-decoration-color
+
+React Error Boundary
+https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary

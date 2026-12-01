@@ -16,9 +16,8 @@ function StoryIndex() {
                 <TagList />
 
                 <section className="panel panel--right">
-                    <h2>Story content</h2>
+                    <h2>Story content 1</h2>
                     <StoryList />
-                    
                 </section>
             </div>
         <script src="js/hello.js"></script>
