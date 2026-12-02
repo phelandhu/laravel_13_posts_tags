@@ -45,3 +45,6 @@ https://runebook.dev/en/docs/tailwindcss/text-decoration-color
 
 React Error Boundary
 https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary
+
+React Error Boundary
+https://github.com/bvaughn/react-error-boundary
