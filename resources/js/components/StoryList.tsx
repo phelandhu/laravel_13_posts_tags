@@ -6,7 +6,7 @@ import { config } from "@/config";
 
 interface Story {
     id: number; // Unique identifier
-    name: string; // Display text
+    title: string; // Display text
     tags: { 
         id: number; 
         name: string; 

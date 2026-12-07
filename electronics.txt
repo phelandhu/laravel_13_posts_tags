@@ -120,9 +120,17 @@ https://www.amazon.com/dp/B0BLNKPL25
 AITRIP 2 Pack ESP32 Development Board ESP32-2432S028R WiFi Bluetooth 2.8 Inch 240X320 Smart Display TFT Module Touch Screen for Arduino
 https://www.amazon.com/dp/B0CLR7MQ91
 
+ideaspark® ESP32 Development Board 16MB Integrated 1.9 inch ST7789 170x320 TFT LCD Display,WiFi+BL Wireless Module,CH340 Driver USB Type-C for Arduino Micropython
+https://www.amazon.com/dp/B0D6QXC813
+
+Waveshare ESP32-S3 1.85inch Round LCD Development Board, 360×360, Supports Wi-Fi & Bluetooth BLE 5, AI Speech, Smart Speaker Box, ESP32 with Display, with Speaker Box, with BAT
+https://www.amazon.com/dp/B0F18VNNSZ
+
+
+
+
 5-Jack Audio Headphone Splitter 5 Way for 3.5mm Devices Multi Earphone Splitter Adaptor 5 Ports Female Connector Adapter (1 Pack)
 https://www.amazon.com/dp/B0DT9BB3L9
-
 
 Audio DAC Hat Sound Card (Audio+V3) for Raspberry PI5 / PI4 / Pi Zero / PI3 / PI3B / PI3B+ / Better Quality Than USB
 https://www.amazon.com/dp/B09T33LJQM

@@ -14,8 +14,8 @@ function StoryShow() {
             console.log("ID Test: ", id);
             const resURL = `${config.apiBaseUrl}/api/v1/stories/${id}`;
             console.log(resURL);
-            const res = await axios.get(`${config.apiBaseUrl}/api/v1/story/${id}`);
-//            const res = await axios.get(resURL);
+//            const res = await axios.get(`${config.apiBaseUrl}/api/v1/story/${id}`);
+            const res = await axios.get(resURL);
             console.log("Response: ", res.data)
             setStories(res);
             setLoading(false);
@@ -29,7 +29,7 @@ function StoryShow() {
         console.log("Story: ", stories)
 //        let storyID = Number(id);
 //        const targetStory: Story | undefined = story_list.data.find(obj => obj.id === storyID);
-//        console.log("targetStory", targetStory?.content);
+        console.log("targetStory", targetStory?.content);
 
         return (
 
