@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Api\V1\PostController;
 use App\Http\Controllers\Api\V1\TagController;
+use App\Models\Post;
 use App\Http\Resources\Api\V1\PostResource;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -16,10 +17,10 @@ Route::get('/stories', function () {
 });
 
 Route::get('/stories/{id}', function ($id) {
-    dd($id);    
-    $post = new PostController;
-    return $post->show($id);
+    $post = Post::find($id);
+    return $post;
 });
+
 /*
 Route::get('/stories', function () {
     return PostResource::collection(Post::with('tags:id,title,description')->where('is_active', true)->get());

@@ -4,6 +4,9 @@ https://www.amazon.com/dp/B0GQM4SRS3
 ESP32 Breakout Board GPIO 1 into 2 Compatible with 30 Pins ESP32S ESP32
 https://www.amazon.com/dp/B0BNQ8V65G
 
+ESP32-3248S035C 3.5" ESP32-S3 Development Board with 480x320 Capacitive Touch Display, ST7796 TFT LCD HMI Smart Display Panel, Dual‑Core WiFi Bluetooth IoT Board for Arduin0 IDE
+https://www.amazon.com/dp/B0D879TQ2P
+
 ESP32-S3 5inch Capacitive Touch LCD Development Board 1024×600 Solution IPS Display with 2.4GHz WiFi and BLE 5 Support,32-bit LX7 Dual-core Processor
 https://www.amazon.com/dp/B0DF76QQZ6
 
@@ -98,6 +101,28 @@ https://www.amazon.com/dp/B0D3LTBQBP
 
 Waveshare ESP32-S3 Smart 86 Box Development Board, Support 2.4GHz Wi-Fi & Bluetooth BLE 5, Onboard 4inch 480 × 480 Pixel Touch Display, 5-Point Touch, RGB Interface
 https://www.amazon.com/dp/B0FL7DVW44
+
+ESP32-C6 1.47inch Display Development Board, 172×320, ESP32 With Display
+https://www.amazon.com/dp/B0DK5J6LX3
+
+ESP32 Development Board Max V1.0 Compatible with Arduino, USB-C, Wi-Fi, Bluetooth, MicroPython Compatible, Single Board Computer Suitable for Building Mini PC/Smart Robot/Game Console (QA009)
+https://www.amazon.com/dp/B0D5D7Q42V
+
+waveshare 4.3inch HDMI LCD 800x480 IPS Display Supports Various Systems Capacitive Touch Screen Support Jetson Nano,Beaglebone Black, Banana pi, Raspberry pi Raspbian/Ubuntu/Kali/Retropie/WIN10 IOT
+https://www.amazon.com/dp/B07MLSPQWY
+
+LILYGO T-SIM7600G-S3-Standard ESP32-S3 TTGO Development Board
+https://www.amazon.com/dp/B0GWR3PBPT
+
+LILYGO T-Display-S3 ESP32-S3 TTGO Development Board
+https://www.amazon.com/dp/B0BLNKPL25
+
+AITRIP 2 Pack ESP32 Development Board ESP32-2432S028R WiFi Bluetooth 2.8 Inch 240X320 Smart Display TFT Module Touch Screen for Arduino
+https://www.amazon.com/dp/B0CLR7MQ91
+
+5-Jack Audio Headphone Splitter 5 Way for 3.5mm Devices Multi Earphone Splitter Adaptor 5 Ports Female Connector Adapter (1 Pack)
+https://www.amazon.com/dp/B0DT9BB3L9
+
 
 Audio DAC Hat Sound Card (Audio+V3) for Raspberry PI5 / PI4 / Pi Zero / PI3 / PI3B / PI3B+ / Better Quality Than USB
 https://www.amazon.com/dp/B09T33LJQM

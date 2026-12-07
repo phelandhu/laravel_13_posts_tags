@@ -1,5 +1,4 @@
 import '../../css/app.css'
-//import "../index.css";
 import "../../css/StoryIndex.css";
 import StoryList from "../components/StoryList";
 import TagList from '../components/TagList';
