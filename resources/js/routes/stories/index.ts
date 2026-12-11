@@ -1,7 +1,7 @@
 import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition, applyUrlDefaults } from './../../wayfinder'
 /**
-* @see \StoryController::index
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::index
+* @see app/Http/Controllers/StoryController.php:12
 * @route '/stories'
 */
 export const index = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -15,8 +15,8 @@ index.definition = {
 } satisfies RouteDefinition<["get","head"]>
 
 /**
-* @see \StoryController::index
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::index
+* @see app/Http/Controllers/StoryController.php:12
 * @route '/stories'
 */
 index.url = (options?: RouteQueryOptions) => {
@@ -24,8 +24,8 @@ index.url = (options?: RouteQueryOptions) => {
 }
 
 /**
-* @see \StoryController::index
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::index
+* @see app/Http/Controllers/StoryController.php:12
 * @route '/stories'
 */
 index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -34,8 +34,8 @@ index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
 })
 
 /**
-* @see \StoryController::index
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::index
+* @see app/Http/Controllers/StoryController.php:12
 * @route '/stories'
 */
 index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -44,8 +44,8 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 })
 
 /**
-* @see \StoryController::index
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::index
+* @see app/Http/Controllers/StoryController.php:12
 * @route '/stories'
 */
 const indexForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -54,8 +54,8 @@ const indexForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => (
 })
 
 /**
-* @see \StoryController::index
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::index
+* @see app/Http/Controllers/StoryController.php:12
 * @route '/stories'
 */
 indexForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -64,8 +64,8 @@ indexForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
 })
 
 /**
-* @see \StoryController::index
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::index
+* @see app/Http/Controllers/StoryController.php:12
 * @route '/stories'
 */
 indexForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -81,8 +81,8 @@ indexForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
 index.form = indexForm
 
 /**
-* @see \StoryController::create
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::create
+* @see app/Http/Controllers/StoryController.php:20
 * @route '/stories/create'
 */
 export const create = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -96,8 +96,8 @@ create.definition = {
 } satisfies RouteDefinition<["get","head"]>
 
 /**
-* @see \StoryController::create
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::create
+* @see app/Http/Controllers/StoryController.php:20
 * @route '/stories/create'
 */
 create.url = (options?: RouteQueryOptions) => {
@@ -105,8 +105,8 @@ create.url = (options?: RouteQueryOptions) => {
 }
 
 /**
-* @see \StoryController::create
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::create
+* @see app/Http/Controllers/StoryController.php:20
 * @route '/stories/create'
 */
 create.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -115,8 +115,8 @@ create.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
 })
 
 /**
-* @see \StoryController::create
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::create
+* @see app/Http/Controllers/StoryController.php:20
 * @route '/stories/create'
 */
 create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -125,8 +125,8 @@ create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 })
 
 /**
-* @see \StoryController::create
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::create
+* @see app/Http/Controllers/StoryController.php:20
 * @route '/stories/create'
 */
 const createForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -135,8 +135,8 @@ const createForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => 
 })
 
 /**
-* @see \StoryController::create
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::create
+* @see app/Http/Controllers/StoryController.php:20
 * @route '/stories/create'
 */
 createForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -145,8 +145,8 @@ createForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
 })
 
 /**
-* @see \StoryController::create
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::create
+* @see app/Http/Controllers/StoryController.php:20
 * @route '/stories/create'
 */
 createForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -162,8 +162,8 @@ createForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => (
 create.form = createForm
 
 /**
-* @see \StoryController::store
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::store
+* @see app/Http/Controllers/StoryController.php:28
 * @route '/stories'
 */
 export const store = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -177,8 +177,8 @@ store.definition = {
 } satisfies RouteDefinition<["post"]>
 
 /**
-* @see \StoryController::store
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::store
+* @see app/Http/Controllers/StoryController.php:28
 * @route '/stories'
 */
 store.url = (options?: RouteQueryOptions) => {
@@ -186,8 +186,8 @@ store.url = (options?: RouteQueryOptions) => {
 }
 
 /**
-* @see \StoryController::store
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::store
+* @see app/Http/Controllers/StoryController.php:28
 * @route '/stories'
 */
 store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -196,8 +196,8 @@ store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
 })
 
 /**
-* @see \StoryController::store
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::store
+* @see app/Http/Controllers/StoryController.php:28
 * @route '/stories'
 */
 const storeForm = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -206,8 +206,8 @@ const storeForm = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => 
 })
 
 /**
-* @see \StoryController::store
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::store
+* @see app/Http/Controllers/StoryController.php:28
 * @route '/stories'
 */
 storeForm.post = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -218,8 +218,8 @@ storeForm.post = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => (
 store.form = storeForm
 
 /**
-* @see \StoryController::show
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::show
+* @see app/Http/Controllers/StoryController.php:36
 * @route '/stories/{story}'
 */
 export const show = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -233,8 +233,8 @@ show.definition = {
 } satisfies RouteDefinition<["get","head"]>
 
 /**
-* @see \StoryController::show
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::show
+* @see app/Http/Controllers/StoryController.php:36
 * @route '/stories/{story}'
 */
 show.url = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions) => {
@@ -260,8 +260,8 @@ show.url = (args: { story: string | number } | [story: string | number ] | strin
 }
 
 /**
-* @see \StoryController::show
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::show
+* @see app/Http/Controllers/StoryController.php:36
 * @route '/stories/{story}'
 */
 show.get = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -270,8 +270,8 @@ show.get = (args: { story: string | number } | [story: string | number ] | strin
 })
 
 /**
-* @see \StoryController::show
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::show
+* @see app/Http/Controllers/StoryController.php:36
 * @route '/stories/{story}'
 */
 show.head = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -280,8 +280,8 @@ show.head = (args: { story: string | number } | [story: string | number ] | stri
 })
 
 /**
-* @see \StoryController::show
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::show
+* @see app/Http/Controllers/StoryController.php:36
 * @route '/stories/{story}'
 */
 const showForm = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -290,8 +290,8 @@ const showForm = (args: { story: string | number } | [story: string | number ] |
 })
 
 /**
-* @see \StoryController::show
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::show
+* @see app/Http/Controllers/StoryController.php:36
 * @route '/stories/{story}'
 */
 showForm.get = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -300,8 +300,8 @@ showForm.get = (args: { story: string | number } | [story: string | number ] | s
 })
 
 /**
-* @see \StoryController::show
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::show
+* @see app/Http/Controllers/StoryController.php:36
 * @route '/stories/{story}'
 */
 showForm.head = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -317,8 +317,8 @@ showForm.head = (args: { story: string | number } | [story: string | number ] | 
 show.form = showForm
 
 /**
-* @see \StoryController::edit
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::edit
+* @see app/Http/Controllers/StoryController.php:44
 * @route '/stories/{story}/edit'
 */
 export const edit = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -332,8 +332,8 @@ edit.definition = {
 } satisfies RouteDefinition<["get","head"]>
 
 /**
-* @see \StoryController::edit
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::edit
+* @see app/Http/Controllers/StoryController.php:44
 * @route '/stories/{story}/edit'
 */
 edit.url = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions) => {
@@ -359,8 +359,8 @@ edit.url = (args: { story: string | number } | [story: string | number ] | strin
 }
 
 /**
-* @see \StoryController::edit
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::edit
+* @see app/Http/Controllers/StoryController.php:44
 * @route '/stories/{story}/edit'
 */
 edit.get = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -369,8 +369,8 @@ edit.get = (args: { story: string | number } | [story: string | number ] | strin
 })
 
 /**
-* @see \StoryController::edit
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::edit
+* @see app/Http/Controllers/StoryController.php:44
 * @route '/stories/{story}/edit'
 */
 edit.head = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -379,8 +379,8 @@ edit.head = (args: { story: string | number } | [story: string | number ] | stri
 })
 
 /**
-* @see \StoryController::edit
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::edit
+* @see app/Http/Controllers/StoryController.php:44
 * @route '/stories/{story}/edit'
 */
 const editForm = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -389,8 +389,8 @@ const editForm = (args: { story: string | number } | [story: string | number ] |
 })
 
 /**
-* @see \StoryController::edit
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::edit
+* @see app/Http/Controllers/StoryController.php:44
 * @route '/stories/{story}/edit'
 */
 editForm.get = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -399,8 +399,8 @@ editForm.get = (args: { story: string | number } | [story: string | number ] | s
 })
 
 /**
-* @see \StoryController::edit
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::edit
+* @see app/Http/Controllers/StoryController.php:44
 * @route '/stories/{story}/edit'
 */
 editForm.head = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -416,8 +416,8 @@ editForm.head = (args: { story: string | number } | [story: string | number ] | 
 edit.form = editForm
 
 /**
-* @see \StoryController::update
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::update
+* @see app/Http/Controllers/StoryController.php:52
 * @route '/stories/{story}'
 */
 export const update = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -431,8 +431,8 @@ update.definition = {
 } satisfies RouteDefinition<["put","patch"]>
 
 /**
-* @see \StoryController::update
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::update
+* @see app/Http/Controllers/StoryController.php:52
 * @route '/stories/{story}'
 */
 update.url = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions) => {
@@ -458,8 +458,8 @@ update.url = (args: { story: string | number } | [story: string | number ] | str
 }
 
 /**
-* @see \StoryController::update
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::update
+* @see app/Http/Controllers/StoryController.php:52
 * @route '/stories/{story}'
 */
 update.put = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -468,8 +468,8 @@ update.put = (args: { story: string | number } | [story: string | number ] | str
 })
 
 /**
-* @see \StoryController::update
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::update
+* @see app/Http/Controllers/StoryController.php:52
 * @route '/stories/{story}'
 */
 update.patch = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'patch'> => ({
@@ -478,8 +478,8 @@ update.patch = (args: { story: string | number } | [story: string | number ] | s
 })
 
 /**
-* @see \StoryController::update
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::update
+* @see app/Http/Controllers/StoryController.php:52
 * @route '/stories/{story}'
 */
 const updateForm = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -493,8 +493,8 @@ const updateForm = (args: { story: string | number } | [story: string | number ]
 })
 
 /**
-* @see \StoryController::update
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::update
+* @see app/Http/Controllers/StoryController.php:52
 * @route '/stories/{story}'
 */
 updateForm.put = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -508,8 +508,8 @@ updateForm.put = (args: { story: string | number } | [story: string | number ] |
 })
 
 /**
-* @see \StoryController::update
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::update
+* @see app/Http/Controllers/StoryController.php:52
 * @route '/stories/{story}'
 */
 updateForm.patch = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -525,8 +525,8 @@ updateForm.patch = (args: { story: string | number } | [story: string | number ]
 update.form = updateForm
 
 /**
-* @see \StoryController::destroy
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::destroy
+* @see app/Http/Controllers/StoryController.php:60
 * @route '/stories/{story}'
 */
 export const destroy = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -540,8 +540,8 @@ destroy.definition = {
 } satisfies RouteDefinition<["delete"]>
 
 /**
-* @see \StoryController::destroy
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::destroy
+* @see app/Http/Controllers/StoryController.php:60
 * @route '/stories/{story}'
 */
 destroy.url = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions) => {
@@ -567,8 +567,8 @@ destroy.url = (args: { story: string | number } | [story: string | number ] | st
 }
 
 /**
-* @see \StoryController::destroy
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::destroy
+* @see app/Http/Controllers/StoryController.php:60
 * @route '/stories/{story}'
 */
 destroy.delete = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -577,8 +577,8 @@ destroy.delete = (args: { story: string | number } | [story: string | number ] |
 })
 
 /**
-* @see \StoryController::destroy
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::destroy
+* @see app/Http/Controllers/StoryController.php:60
 * @route '/stories/{story}'
 */
 const destroyForm = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -592,8 +592,8 @@ const destroyForm = (args: { story: string | number } | [story: string | number 
 })
 
 /**
-* @see \StoryController::destroy
-* @see [unknown]:0
+* @see \App\Http\Controllers\StoryController::destroy
+* @see app/Http/Controllers/StoryController.php:60
 * @route '/stories/{story}'
 */
 destroyForm.delete = (args: { story: string | number } | [story: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({

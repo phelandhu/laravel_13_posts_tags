@@ -21,7 +21,7 @@ const App: React.FC = () => {
           <Routes>
             <Route path="/" element={<StoryIndex />} />
             <Route path="/story/:id" element={<StoryView />} />
-            <Route path="/tags/:id" element={<StoryListView />} />
+            <Route path="/tag/:id" element={<StoryListView />} />
           </Routes>
         </main>
       </Router>

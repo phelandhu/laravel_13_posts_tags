@@ -42,6 +42,12 @@ https://www.amazon.com/dp/B09V4TFNY7
 AITRIP 3PCS ESP32-C3 Super Mini Development Board with 0.42 inch OLED, 4MB Flash, 2.4GHz Bluetooth 5.0 ESP32 C3 Module for Arduino IoT DIY Electronic Projects
 https://www.amazon.com/dp/B0F37JWCDW
 
+AITRIP 3PCS ESP32-C3 Super Mini Development Board with 0.42 inch OLED, 4MB Flash, 2.4GHz Bluetooth 5.0 ESP32 C3 Module for Arduino IoT DIY Electronic Projects
+https://www.amazon.com/dp/B0F37JWCDW
+
+AITRIP 4.0'' ESP32 Touchscreen, Esp32 Display 4.0'' 320x480 Touch LCD Screen ST7796 Driver LCD TFT Screen Module Type-C Compatible with Arduino
+https://www.amazon.com/dp/B0GGB5W5XK
+
 LILYGO T-Display-S3 ESP32-S3 TTGO Development Board
 https://www.amazon.com/dp/B0C2T6DP5J
 
@@ -171,17 +177,35 @@ https://www.amazon.com/dp/B0DK4QTMXC
 Seeed Studio XIAO ESP32-S3 Sense Board with Camera & Microphone
 https://www.amazon.com/dp/B0C69FFVHH
 
+ESP32-S3 1.3inch Display Development Board, ESP32 with Display 240x240 Pixels, Built-in ST7789V2 Chip and 6-Axis IMU, 262K Color, SPI Communication, Supports 90° Hardware Rotation, with Case
+https://www.amazon.com/dp/B0F2HZ4KVL
+
 ESP32-S3 1.47inch Display Development Board, 172×320 Pixels, 262K Color, Dual-Core Processor Up to 240MHz Frequency, Supports Wi-F-i & Blue-Too-th with Colorful RGB LED, ESP32 with Display
 https://www.amazon.com/dp/B0DJW4N962
 
+Waveshare ESP32-GEEK Development Board, Based On ESP32-S3R2 Controller Chip, with 1.14inch 65K Color LCD, Supports WiFi & Bluetooth LE, USB-A Male Port, with White Plastic Case
+https://www.amazon.com/dp/B0CR1HVVHZ
+
 waveshare ESP32-S3 1.9inch Touch Display Development Board,170×320 Pixels 262K Color LCD Screen Support 2.4GHz WiFi and Bluetooth BLE 5 Supports 90°Hardware Rotation
 https://www.amazon.com/dp/B0F7K3H5GZ
+
+RP2350 2.8inch Capacitive Touch Display Development Board, 240x320, IPS Panel, 5-Point Touch, SPI Interface Display, Accelerometer and Gyroscope Sensor, I2C Interface 5-Point Touch
+https://www.amazon.com/dp/B0F441H69Y
+
+waveshare 4inch Square Capacitive Touch Screen LCD Compatible with Raspberry Pi 4B/3B+/3B/2B/B+/A+/Zero/Zero W/WH/Zero 2W 720×720 Resolution DPI IPS Toughened Glass Cover Low Power Solution
+https://www.amazon.com/dp/B093D9LQ2T
 
 DC 5V/12V Bluetooth 5.0 Audio Decoder Board Audio Module USB AUX SD FM Radio Lossless MP3/ WMA/WAV/FLAC/APE Decoder Board Module, Colors Screen Display (Black)
 https://www.amazon.com/dp/B07LG566DS
 
 waveshare 4inch Square Capacitive Touch Screen LCD Compatible with Raspberry Pi 4B/3B+/3B/2B/B+/A+/Zero/Zero W/WH/Zero 2W 720×720 Resolution DPI IPS Toughened Glass Cover Low Power Solution
 https://www.amazon.com/dp/B093D9LQ2T
+
+ACEIRMC 6pcs ESP32 GPIO Breakout Board 30Pins ESP32 Development Board Type-C USB and Micro USB CH340C WiFi+Bluetooth Ultra-Low Power Dual Core ESP32-DevKitC-32 Expansion Board
+https://www.amazon.com/dp/B0CTBGLL9Z
+
+Diann 4pcs MP3 Voice Playback Module DY-SV5W Player Music Voice Board IO Trigger UART Serial Adapter Control Playback Module Sound Board Amplifier Board Support 32G Card
+https://www.amazon.com/dp/B0CG6CL2SC
 
 USB Volume Knob Controller Multimedia Computer Sound Controller
 with Play/Pause/Back/Forward Function,One-Click Mute for Phone PC Speaker Audio Adjustment
@@ -202,7 +226,8 @@ https://www.amazon.com/dp/B0CN1C1VPR
 ELECROW 2.1" ESP32 Rotary Display 480x480 HMI IPS Round Knob Touch Display
 https://www.amazon.com/dp/B0G3TZGRC4
 
-
+Big Knob Passive Monitor Controller, XLR and 3.5mm Interface Large Volume Knob Mute Control Passive Studio Monitor Controller Stereo Monitor Volume Controller
+https://www.amazon.com/dp/B0B9CJXZ2N
 
 
 

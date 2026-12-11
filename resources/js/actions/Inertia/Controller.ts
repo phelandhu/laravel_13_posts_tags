@@ -82,24 +82,24 @@ Controller980bb49ee7ae63891f1d891d2fbcf1c9.form = Controller980bb49ee7ae63891f1d
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
-* @route '/tags/{ID}'
+* @route '/tag/{ID}'
 */
-const Controller482b287d26c99650417459c2e1e064de = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
-    url: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+const Controllereef8de26c5260bd48dae4b063f2d066d = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controllereef8de26c5260bd48dae4b063f2d066d.url(args, options),
     method: 'get',
 })
 
-Controller482b287d26c99650417459c2e1e064de.definition = {
+Controllereef8de26c5260bd48dae4b063f2d066d.definition = {
     methods: ["get","head"],
-    url: '/tags/{ID}',
+    url: '/tag/{ID}',
 } satisfies RouteDefinition<["get","head"]>
 
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
-* @route '/tags/{ID}'
+* @route '/tag/{ID}'
 */
-Controller482b287d26c99650417459c2e1e064de.url = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions) => {
+Controllereef8de26c5260bd48dae4b063f2d066d.url = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions) => {
     if (typeof args === 'string' || typeof args === 'number') {
         args = { ID: args }
     }
@@ -116,7 +116,7 @@ Controller482b287d26c99650417459c2e1e064de.url = (args: { ID: string | number } 
         ID: args.ID,
     }
 
-    return Controller482b287d26c99650417459c2e1e064de.definition.url
+    return Controllereef8de26c5260bd48dae4b063f2d066d.definition.url
             .replace('{ID}', parsedArgs.ID.toString())
             .replace(/\/+$/, '') + queryParams(options)
 }
@@ -124,50 +124,50 @@ Controller482b287d26c99650417459c2e1e064de.url = (args: { ID: string | number } 
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
-* @route '/tags/{ID}'
+* @route '/tag/{ID}'
 */
-Controller482b287d26c99650417459c2e1e064de.get = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
-    url: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+Controllereef8de26c5260bd48dae4b063f2d066d.get = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controllereef8de26c5260bd48dae4b063f2d066d.url(args, options),
     method: 'get',
 })
 
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
-* @route '/tags/{ID}'
+* @route '/tag/{ID}'
 */
-Controller482b287d26c99650417459c2e1e064de.head = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
-    url: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+Controllereef8de26c5260bd48dae4b063f2d066d.head = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: Controllereef8de26c5260bd48dae4b063f2d066d.url(args, options),
     method: 'head',
 })
 
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
-* @route '/tags/{ID}'
+* @route '/tag/{ID}'
 */
-const Controller482b287d26c99650417459c2e1e064deForm = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
-    action: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+const Controllereef8de26c5260bd48dae4b063f2d066dForm = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controllereef8de26c5260bd48dae4b063f2d066d.url(args, options),
     method: 'get',
 })
 
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
-* @route '/tags/{ID}'
+* @route '/tag/{ID}'
 */
-Controller482b287d26c99650417459c2e1e064deForm.get = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
-    action: Controller482b287d26c99650417459c2e1e064de.url(args, options),
+Controllereef8de26c5260bd48dae4b063f2d066dForm.get = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controllereef8de26c5260bd48dae4b063f2d066d.url(args, options),
     method: 'get',
 })
 
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
-* @route '/tags/{ID}'
+* @route '/tag/{ID}'
 */
-Controller482b287d26c99650417459c2e1e064deForm.head = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
-    action: Controller482b287d26c99650417459c2e1e064de.url(args, {
+Controllereef8de26c5260bd48dae4b063f2d066dForm.head = (args: { ID: string | number } | [ID: string | number ] | string | number, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controllereef8de26c5260bd48dae4b063f2d066d.url(args, {
         [options?.mergeQuery ? 'mergeQuery' : 'query']: {
             _method: 'HEAD',
             ...(options?.query ?? options?.mergeQuery ?? {}),
@@ -176,7 +176,7 @@ Controller482b287d26c99650417459c2e1e064deForm.head = (args: { ID: string | numb
     method: 'get',
 })
 
-Controller482b287d26c99650417459c2e1e064de.form = Controller482b287d26c99650417459c2e1e064deForm
+Controllereef8de26c5260bd48dae4b063f2d066d.form = Controllereef8de26c5260bd48dae4b063f2d066dForm
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
@@ -524,7 +524,7 @@ Controllere19ee86e9cf603ce1a59a1ec5d21dec5.form = Controllere19ee86e9cf603ce1a59
 */
 const Controller = {
     '/': Controller980bb49ee7ae63891f1d891d2fbcf1c9,
-    '/tags/{ID}': Controller482b287d26c99650417459c2e1e064de,
+    '/tag/{ID}': Controllereef8de26c5260bd48dae4b063f2d066d,
     '/story/{id}': Controller81a5059f246dd06975fb153d7696c813,
     '/students': Controller256bd316da50b30bb240fb5d05a8acc0,
     '/dashboard': Controller42a740574ecbfbac32f8cc353fc32db9,
