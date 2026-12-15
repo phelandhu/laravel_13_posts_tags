@@ -11,7 +11,7 @@ Route::apiResource('posts', PostController::class);
 Route::apiResource('tags', TagController::class);
 
 Route::get('/', function () {
-    return "Hello API";
+    return "Hello API V1";
 });
 
 Route::get('/stories', function () {
@@ -25,17 +25,11 @@ Route::get('/stories/{id}', function ($id) {
 });
 
 
-Route::get('/tags/{id}', function ($id) {
-    return "Hello API";
-/*
-        $tag = new Tag();
-        $tags = $tag->getTagFrontPage();
-        return response()->json($tags);
-*/
-/*
-    $tag = Tag::find($id);
-    return $tag;
-    */
+Route::get('/tags/stories/{id}', function ($id) {
+    // Get the ID of the tag, then get the posts associated with that tag
+    // SELECT * FROM posts where id in (SELECT post_id FROM post_tag where tag_id = $id);
+    return "Hello API - $id";
+
 });
 
 /*

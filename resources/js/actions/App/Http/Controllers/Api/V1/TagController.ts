@@ -243,7 +243,7 @@ show.form = showForm
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::update
-* @see app/Http/Controllers/Api/V1/TagController.php:58
+* @see app/Http/Controllers/Api/V1/TagController.php:59
 * @route '/api/v1/tags/{tag}'
 */
 export const update = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -258,7 +258,7 @@ update.definition = {
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::update
-* @see app/Http/Controllers/Api/V1/TagController.php:58
+* @see app/Http/Controllers/Api/V1/TagController.php:59
 * @route '/api/v1/tags/{tag}'
 */
 update.url = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -291,7 +291,7 @@ update.url = (args: { tag: number | { id: number } } | [tag: number | { id: numb
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::update
-* @see app/Http/Controllers/Api/V1/TagController.php:58
+* @see app/Http/Controllers/Api/V1/TagController.php:59
 * @route '/api/v1/tags/{tag}'
 */
 update.put = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -301,7 +301,7 @@ update.put = (args: { tag: number | { id: number } } | [tag: number | { id: numb
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::update
-* @see app/Http/Controllers/Api/V1/TagController.php:58
+* @see app/Http/Controllers/Api/V1/TagController.php:59
 * @route '/api/v1/tags/{tag}'
 */
 update.patch = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'patch'> => ({
@@ -311,7 +311,7 @@ update.patch = (args: { tag: number | { id: number } } | [tag: number | { id: nu
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::update
-* @see app/Http/Controllers/Api/V1/TagController.php:58
+* @see app/Http/Controllers/Api/V1/TagController.php:59
 * @route '/api/v1/tags/{tag}'
 */
 const updateForm = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -326,7 +326,7 @@ const updateForm = (args: { tag: number | { id: number } } | [tag: number | { id
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::update
-* @see app/Http/Controllers/Api/V1/TagController.php:58
+* @see app/Http/Controllers/Api/V1/TagController.php:59
 * @route '/api/v1/tags/{tag}'
 */
 updateForm.put = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -341,7 +341,7 @@ updateForm.put = (args: { tag: number | { id: number } } | [tag: number | { id: 
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::update
-* @see app/Http/Controllers/Api/V1/TagController.php:58
+* @see app/Http/Controllers/Api/V1/TagController.php:59
 * @route '/api/v1/tags/{tag}'
 */
 updateForm.patch = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -358,7 +358,7 @@ update.form = updateForm
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::destroy
-* @see app/Http/Controllers/Api/V1/TagController.php:66
+* @see app/Http/Controllers/Api/V1/TagController.php:67
 * @route '/api/v1/tags/{tag}'
 */
 export const destroy = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -373,7 +373,7 @@ destroy.definition = {
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::destroy
-* @see app/Http/Controllers/Api/V1/TagController.php:66
+* @see app/Http/Controllers/Api/V1/TagController.php:67
 * @route '/api/v1/tags/{tag}'
 */
 destroy.url = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -406,7 +406,7 @@ destroy.url = (args: { tag: number | { id: number } } | [tag: number | { id: num
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::destroy
-* @see app/Http/Controllers/Api/V1/TagController.php:66
+* @see app/Http/Controllers/Api/V1/TagController.php:67
 * @route '/api/v1/tags/{tag}'
 */
 destroy.delete = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -416,7 +416,7 @@ destroy.delete = (args: { tag: number | { id: number } } | [tag: number | { id: 
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::destroy
-* @see app/Http/Controllers/Api/V1/TagController.php:66
+* @see app/Http/Controllers/Api/V1/TagController.php:67
 * @route '/api/v1/tags/{tag}'
 */
 const destroyForm = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -431,7 +431,7 @@ const destroyForm = (args: { tag: number | { id: number } } | [tag: number | { i
 
 /**
 * @see \App\Http\Controllers\Api\V1\TagController::destroy
-* @see app/Http/Controllers/Api/V1/TagController.php:66
+* @see app/Http/Controllers/Api/V1/TagController.php:67
 * @route '/api/v1/tags/{tag}'
 */
 destroyForm.delete = (args: { tag: number | { id: number } } | [tag: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
