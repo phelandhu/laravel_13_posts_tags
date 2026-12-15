@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\PostController;
+use App\Http\Controllers\StoryController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 
@@ -15,6 +16,11 @@ Route::get('/tags/{id}', function ($id) {
 })->name('stories.index');
 */
 Route::inertia('/', 'welcome')->name('home');
+
+Route::inertia('/tag/{ID}', 'welcome');
+
+Route::inertia('/story/{id}', 'welcome');
+
 
 Route::inertia('/students', 'Students/Index', [
     'foo' => 'bar',

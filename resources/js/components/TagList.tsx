@@ -7,10 +7,15 @@ function TagList() {
   const [tags, setTags] = useState([]);
   const [loading, setLoading] = useState(false);
 
+  interface Tag { 
+    id: number; 
+    title: string; 
+    group: number };
+
   useEffect(() => {
     const loadTags = async () => {
       setLoading(true);
-      const res = await axios.get(`${config.apiBaseUrl}/api/tags`);
+      const res = await axios.get(`${config.apiBaseUrl}/api/v1/tags`);
       setTags(res.data);
       setLoading(false);
     };

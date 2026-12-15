@@ -15,6 +15,8 @@ class PostController extends Controller
     public function index()
     {
         $posts = Post::all();
+//        $post = new Post();
+//        $posts = $post->getFrontPageStories;
         return response()->json($posts);
     }
 
@@ -32,6 +34,10 @@ class PostController extends Controller
     public function show(Post $post)
     {
         //
+        dd($post);
+        return Inertia::render('Posts/Show', [
+            'post' => Post::findOrFail($id)
+        ]);
     }
 
     /**

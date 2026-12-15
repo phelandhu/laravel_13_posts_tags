@@ -18,12 +18,12 @@ Route::get('/users', function () {
     return response()->json($users);
 });
 
-Route::get('/tags', [TagController::class, 'front_tags']);
-Route::get('/tags/{id}', [TagController::class, 'front_tags']);  //change it so it gets all of the stories with this tag
+//Route::get('/tags', [TagController::class, 'front_tags']);
+//Route::get('/tags/{id}', [TagController::class, 'front_tags']);  //change it so it gets all of the stories with this tag
 
     
 //Route::get('/stories', [PostController::class, 'front_stories']);
-
+/*
 Route::get('/stories', function () {
     return PostResource::collection(Post::with('tags:id,title,description')->where('is_active', true)->get());
 });
@@ -31,7 +31,7 @@ Route::get('/stories', function () {
 Route::get('/stories/{id}', function ($id) {
     return new PostResource(Post::with('tags:id,title,description')->where('is_active', true)->findOrFail($id));
 });
-
+*/
 
 
 /*
