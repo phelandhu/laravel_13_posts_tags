@@ -16,3 +16,6 @@ https://stackoverflow.com/questions/40719951/how-to-use-react-router-with-larave
 https://laracasts.com/discuss/channels/javascript/laravel-mix-solution-to-historyapifallback
 
 https://www.reddit.com/r/reactjs/comments/1xlo86x/best_way_to_structure_react_router_in_a_large/
+
+
+https://laravelcompany.com/blog/2108-how-to-use-react-router-with-laravel/

@@ -11,6 +11,10 @@
         "types:check": "tsc --noEmit"
     },
     "dependencies": {
+        "@babel/core": "^8.1.3",
+        "@babel/preset-env": "^8.0.7",
+        "@babel/preset-react": "^8.0.1",
+        "@babel/register": "^8.1.2",
         "@inertiajs/react": "^3.0.0",
         "@inertiajs/vite": "^3.0.0",
         "@laravel/passkeys": "^0.2.0",
@@ -38,8 +42,8 @@
         "input-otp": "^1.4.2",
         "laravel-vite-plugin": "^3.0.0",
         "lucide-react": "^0.475.0",
-        "react": "^19.2.0",
-        "react-dom": "^19.2.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
         "react-night-toggle": "^1.2.2",
         "react-router-dom": "^7.18.4",
         "react-tooltip": "^6.0.10",
