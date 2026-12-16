@@ -32,6 +32,8 @@ https://laracasts.com/discuss/channels/javascript/laravel-mix-solution-to-histor
 
 https://www.reddit.com/r/reactjs/comments/1xlo86x/best_way_to_structure_react_router_in_a_large/
 
+
+https://laravelcompany.com/blog/2108-how-to-use-react-router-with-laravel/
 React Tooltips
 https://react-tooltip.com/docs/getting-started
 
