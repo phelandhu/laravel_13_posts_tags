@@ -25,6 +25,18 @@ Divinity: Dragon Kingdom
 Vietnam war horror novel
 "I Am the River"
 
+10 Cosmic horrors where cultists bow to a creature that isn't a God
+The Empty Man (2020)
+Dagon (2001)
+The Void (2016)
+The Call of Cthulthu (2005)
+The Ritual (2017)
+Jug Face (2013)
+The Whisperer in the Darkness (2011)
+Older Gods (2023)
+Sacrifice (2020)
+In the Mouth of Madness (1994)
+
 
 https://stackoverflow.com/questions/40719951/how-to-use-react-router-with-laravel
 

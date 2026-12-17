@@ -42,7 +42,6 @@ https://www.amazon.com/dp/B0D9655V74
 ESP32-S3 Development Board with 3.49inch Touch LCD QSPI IPS Display, 172×640 Resolution, ESP32-S3R8 Dual-core Processor, Support AI Interaction and Offline Voice Control (Without Battery)
 https://www.amazon.com/dp/B0FSD7HPZV
 
-
 2 Pack WT32-ETH01 ESP32 Module Ethernet WiFi Bluetooth Development Board WT32-ETH01 Embedded Serial Port to Ethernet Converter Serial to WiFi&Bluetooth MCU Module
 https://www.amazon.com/dp/B09V4TFNY7
 
@@ -139,8 +138,12 @@ https://www.amazon.com/dp/B0D6QXC813
 Waveshare ESP32-S3 1.85inch Round LCD Development Board, 360×360, Supports Wi-Fi & Bluetooth BLE 5, AI Speech, Smart Speaker Box, ESP32 with Display, with Speaker Box, with BAT
 https://www.amazon.com/dp/B0F18VNNSZ
 
+Top Raspberry Pi Touchscreen
+https://top10best.how/raspberry-pi-touchscreen
 
-
+Raspberry Pi RGB LED Module | 317990017
+LED Display Dot Matrix Development Board
+https://www.arrow.com/en/products/317990017/seeed-technology-limited.html
 
 5-Jack Audio Headphone Splitter 5 Way for 3.5mm Devices Multi Earphone Splitter Adaptor 5 Ports Female Connector Adapter (1 Pack)
 https://www.amazon.com/dp/B0DT9BB3L9
